@@ -1,0 +1,7 @@
+{
+  "name": "EVM Masterclass",
+  "description": "A high-performance interactive presentation deck for technical interviews focusing on Ethereum, EVM, and Solidity standards.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
